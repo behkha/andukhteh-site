@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<!-- data-sms: "on" shows the bank-SMS block and its question; set "off" until Bazaar allows SMS reading (spec/work/bazaar.md). -->
+<html lang="fa" dir="rtl" data-sms="on">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>اندوخته | حسابداری شخصی</title>
+<meta name="description" content="پولت به طلا چقدر می‌ارزد؟ دفتر حساب رایگان، بدون ثبت‌نام.">
+<meta name="theme-color" content="#F2F4F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F1319" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://behkha.github.io/andukhteh-site/">
+<meta property="og:title" content="اندوخته | حسابداری شخصی">
+<meta property="og:description" content="پولت به طلا چقدر می‌ارزد؟ دفتر حساب رایگان، بدون ثبت‌نام.">
+<meta property="og:url" content="https://behkha.github.io/andukhteh-site/">
+<meta property="og:locale" content="fa_IR">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preload" href="fonts/vazirmatn-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/vazirmatn-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/markazi-semibold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="/" aria-label="اندوخته"><img src="icon.svg" alt="" width="40" height="40"><span>اندوخته</span></a>
+  <nav>
+    <a class="quiet" href="#questions">پرسش‌ها</a>
+    <a class="btn small" href="https://cafebazaar.ir/app/ir.andukhteh">دریافت از بازار</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-text">
+    <h1>پولت به طلا چقدر می‌ارزد؟</h1>
+
+    <form class="calc" id="calc" novalidate>
+      <label for="money">پارسال این‌قدر پول داشتم</label>
+      <div class="field">
+        <input id="money" name="money" inputmode="numeric" autocomplete="off" value="۵۰۰٬۰۰۰٬۰۰۰" dir="ltr" aria-describedby="unit">
+        <span id="unit">تومان</span>
+      </div>
+      <div class="chips">
+        <button type="button" data-v="100000000">۱۰۰ میلیون</button>
+        <button type="button" data-v="500000000">۵۰۰ میلیون</button>
+        <button type="button" data-v="1000000000">۱ میلیارد</button>
+      </div>
+      <div class="result" aria-live="polite">
+        <p class="then"><span>آذر ۱۴۰۴</span><b id="g-then">۳۹٫۴</b><em>گرم طلا</em><i></i></p>
+        <p class="now"><span>آذر ۱۴۰۵، همان پول</span><b id="g-now">۱۸٫۷</b><em>گرم طلا</em><i></i></p>
+        <strong dir="ltr">−۵۳٪</strong>
+      </div>
+      <p class="source">هر گرم طلای ۱۸: آذر ۱۴۰۴، ۱۲٫۷ میلیون تومان؛ آذر ۱۴۰۵، ۲۶٫۸ میلیون. منبع: tgju، ۱۳ آذر ۱۴۰۵</p>
+    </form>
+
+    <div class="hero-cta">
+      <p>اندوخته همین را برای همهٔ دارایی‌ات حساب می‌کند.</p>
+      <a class="btn" href="https://cafebazaar.ir/app/ir.andukhteh">دریافت از بازار</a>
+    </div>
+  </div>
+
+  <div class="phone hero-phone">
+    <img src="img/screen-gold.webp" width="640" height="1344" alt="صفحهٔ «ارزش واقعی» در اندوخته: دارایی خالص ۳۰٫۰۲ گرم طلا، پارسال ۴۳٫۱۳ گرم">
+  </div>
+</section>
+
+<section class="story" aria-label="اندوخته چه می‌کند">
+  <article class="tile tall sms">
+    <h2>پیامک بانک، خودش ثبت می‌شود</h2>
+    <p>اندوخته پیامک بانک را روی همین گوشی می‌خواند و خرج را خودش ثبت می‌کند. هیچ پیامکی از گوشی بیرون نمی‌رود.</p>
+    <div class="stage" style="--r:.3312;--at:1.0538">
+      <div class="phone"><img src="img/screen-sms.webp" width="640" height="1344" loading="lazy" alt="دفتر اندوخته با خرج‌های این ماه"></div>
+      <img class="lift" src="img/card-sms.webp" width="800" height="265" loading="lazy" alt="اعلان اندوخته: بانک سامان، برداشت ۱٬۲۴۰٬۰۰۰ تومان">
+    </div>
+  </article>
+
+  <article class="tile">
+    <h2>چک و قسط از یادت نمی‌رود</h2>
+    <p>پیش از سررسید یادت می‌اندازد و اگر حساب کم داشته باشد، همان‌جا می‌گوید چقدر.</p>
+    <img class="card" src="img/card-dues.webp" width="800" height="448" loading="lazy" alt="چک اجاره، ۱۵٬۰۰۰٬۰۰۰ تومان، ۴ روز دیگر؛ بانک ملت ۳٬۱۵۰٬۰۰۰ تومان کم دارد">
+  </article>
+
+  <article class="tile">
+    <h2>تا آخر ماه چقدر می‌توانی خرج کنی؟</h2>
+    <p>چک و قسط و بودجهٔ ماه را کنار می‌گذارد و می‌گوید چقدر برای خرج کردن مانده.</p>
+    <img class="card" src="img/card-ahead.webp" width="800" height="351" loading="lazy" alt="می‌توانی تا پایان ماه ۴٬۶۸۶٬۰۰۰ تومان خرج کنی">
+  </article>
+
+  <article class="tile wide">
+    <h2>می‌بینی کجا تند رفته‌ای</h2>
+    <p>برای هر دسته سقف بگذار. هر جا تندتر از ماه خرج کرده باشی، همان ردیف رنگ می‌گیرد.</p>
+    <img class="card" src="img/card-budget.webp" width="800" height="177" loading="lazy" alt="بودجهٔ بیرون‌رفتن: ۳٬۲۱۰٬۰۰۰ از ۳٬۰۰۰٬۰۰۰ تومان، ۲۱۰٬۰۰۰ بیش از بودجه">
+  </article>
+
+  <article class="tile wide flip">
+    <h2>بدون ثبت‌نام، بدون کد ورود</h2>
+    <p>همه‌چیز روی گوشی خودت می‌ماند و بدون اینترنت کار می‌کند. هر وقت بخواهی از دفترت فایل اکسل یا نسخهٔ پشتیبان می‌گیری.</p>
+    <img class="card" src="img/card-private.webp" width="800" height="489" loading="lazy" alt="نخستین صفحهٔ اندوخته: زبان و واحد پول">
+  </article>
+</section>
+
+<section class="questions" id="questions">
+  <h2>پرسش‌ها</h2>
+  <div class="faq">
+    <details open>
+      <summary>رایگان است؟</summary>
+      <p>دفتر برای همیشه رایگان است.</p>
+    </details>
+    <details>
+      <summary>ثبت‌نام می‌خواهد؟</summary>
+      <p>نه. ثبت‌نام و کد ورود نمی‌خواهد و بدون اینترنت هم کار می‌کند.</p>
+    </details>
+    <details class="sms">
+      <summary>پیامک‌هایم کجا می‌روند؟</summary>
+      <p>هیچ‌جا. برای ثبت خودکار، اندوخته اجازهٔ خواندن پیامک می‌خواهد و فقط پیامک بانک‌هایی را می‌خواند که خودت انتخاب کنی، روی همین گوشی. اگر اجازه ندهی، خرج‌ها را دستی ثبت می‌کنی.</p>
+    </details>
+    <details>
+      <summary>قیمت طلا و ارز از کجا می‌آید؟</summary>
+      <p>از اینترنت گرفته می‌شود. بدون اینترنت، آخرین قیمتی را که گرفته شده می‌بینی.</p>
+    </details>
+    <details>
+      <summary>اگر گوشی‌ام را عوض کنم؟</summary>
+      <p>دفتر فقط روی همین گوشی نگه داشته می‌شود. پیش از پاک کردن برنامه یا عوض کردن گوشی، از «تنظیمات» پشتیبان بگیر، یا پشتیبان خودکار هفتگی را روشن کن.</p>
+    </details>
+    <details>
+      <summary>روی چه گوشی‌هایی کار می‌کند؟</summary>
+      <p>روی اندروید ۷ و بالاتر.</p>
+    </details>
+  </div>
+</section>
+
+<section class="end">
+  <h2>دفتر رایگان، برای همیشه</h2>
+  <a class="btn light" href="https://cafebazaar.ir/app/ir.andukhteh">دریافت از بازار</a>
+</section>
+</main>
+
+<footer class="foot">
+  <span class="brand">اندوخته</span>
+  <a href="#questions">پرسش‌ها</a>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
